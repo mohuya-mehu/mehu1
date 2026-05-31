@@ -348,3 +348,14 @@ color: #a855f7;
         align-items: center;
     }
 }
+
+.all-contact{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;  
+}
+.contact-me{
+  align-items: center;
+}
+
